@@ -1,0 +1,148 @@
+/* ====== 🌱 ธีมสวน OOP ====== */
+
+/* พื้นหลังสีฟ้า-เขียวธรรมชาติ */
+body {
+  font-family: "Kanit", sans-serif;
+  background: linear-gradient(to bottom, #d9f8e7, #b6f0c4);
+  color: #2f3e1d;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+/* ส่วนหัวของเว็บ */
+header {
+  background: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 20px 10px;
+  border-bottom: 4px solid #2e7d32;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin-top: 5px;
+  font-size: 1.1rem;
+}
+
+/* ====== กล่องแสดงผลหลัก ====== */
+div {
+  box-sizing: border-box;
+}
+
+/* กล่องของฟอร์มเพิ่มต้นไม้ */
+h2 {
+  color: #33691e;
+  text-shadow: 1px 1px 1px #b2ff59;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #81c784;
+  margin: 5px;
+  width: 200px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input[type="text"]:focus {
+  border-color: #388e3c;
+  background-color: #e8f5e9;
+}
+
+/* ปุ่มทั่วไป */
+button {
+  padding: 8px 15px;
+  margin: 5px;
+  background-color: #81c784;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #66bb6a;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* ปุ่มเฉพาะธีม (คุณสามารถใส่ className ใน JSX ได้ภายหลัง) */
+button.water {
+  background-color: #4fc3f7;
+}
+button.harvest {
+  background-color: #ffb74d;
+}
+button.fertilize {
+  background-color: #a5d6a7;
+}
+
+/* กล่องต้นไม้แต่ละต้น */
+.plant-card {
+  background-color: #ffffffa8;
+  border: 2px solid #a5d6a7;
+  border-radius: 15px;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 400px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+  transition: 0.2s;
+}
+
+.plant-card:hover {
+  transform: translateY(-3px);
+  background-color: #f1f8e9;
+}
+
+/* ชื่อของต้นไม้ */
+.plant-card h3 {
+  margin-top: 0;
+  color: #2e7d32;
+}
+
+/* สถานะต้นไม้ */
+.plant-card p {
+  font-size: 1rem;
+  margin: 8px 0;
+  font-style: italic;
+}
+
+/* ส่วนของรายการต้นไม้ */
+h2 {
+  text-align: center;
+}
+
+.plant-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* ปุ่มใหญ่ใน GardenView เช่น สภาพอากาศ / เวลาผ่านไป */
+.big-button {
+  display: block;
+  margin: 20px auto;
+  background: linear-gradient(to right, #66bb6a, #43a047);
+  font-size: 1.1rem;
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.big-button:hover {
+  background: linear-gradient(to right, #81c784, #4caf50);
+}
